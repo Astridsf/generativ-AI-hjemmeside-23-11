@@ -1,0 +1,91 @@
+* {
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #fdf6ee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* --- HEADER --- */
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+header p {
+    font-size: 20px;
+    text-align: center;
+    max-width: 600px;
+}
+
+/* --- INPUT SECTION --- */
+
+.input-section {
+    margin-top: 30px;
+}
+
+/* alle input-grupper */
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 25px;
+}
+
+/* budget input række */
+
+.inline-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* alle inputfelter */
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* --- BUTTONS --- */
+
+.btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #eee;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    cursor: pointer;        /*Når musen kører hen over knappen --> pilen bliver til en hånd*/
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background: #e2e2e2;
+}
+
+/* --- OUTPUT --- */
+
+.output-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#output {
+    white-space: pre-line;
+    max-width: 650px;
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
