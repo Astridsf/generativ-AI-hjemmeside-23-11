@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejsebudget</title>
+    <link rel="stylesheet" href="index.css">
+
+    <!-- Google Font, kildehenvisning: https://fonts.google.com/selection/embed-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!--HEADER-->
+
+<header>
+    <h1>Rejsebudget Beregner</h1>
+    <p>
+        Indtast land, budget og antal dage for at få et overblik over,
+        hvad din rejse cirka kommer til at koste. Tryk derefter på knappen for at se resultatet.
+    </p>
+</header>
+
+<!--MAIN-->
+
+<main>
+
+    <section class="input-section">
+        <h2>Indtast dine oplysninger</h2>
+
+        <div class="input-group">
+            <label for="country">Land eller by:</label>
+            <input type="text" id="country">
+        </div>
+
+        <div class="input-group">
+            <label for="budget">Budget:</label>
+            <div class="inline-row">
+                <input type="number" id="budget">
+                <span class="money">Kroner</span>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label for="nDays">Antal dage:</label>
+            <input type="number" id="nDays">
+        </div>
+
+        <div class="input-group">
+            <label for="key">API key:</label>
+            <input type="text" id="key">
+        </div>
+
+        <button id="click" class="btn">Beregn rejsebudget</button>
+        <button id="resetBtn" class="btn reset">Nulstil</button>
+    </section>
+
+    <section class="output-section">
+        <div id="output"></div>
+    </section>
+
+</main>
+
+<script src="index.js"></script>
+
+</body>
+</html>
